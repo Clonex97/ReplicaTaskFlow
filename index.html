@@ -135,18 +135,253 @@
                         </form>
                     </div>
 
+                    
                     <!--Tablero de tareas-->
-                    <div class="tablero"></div>
+                    <div class="tablero">
+
+                        <!--Columna por hacer-->
+                        <div class="columna por-hacer">
+
+                            <div class="titulo-columna">
+                                <span class="punto"></span>
+                                <h3>Por hacer</h3>
+                                <span class="contador">3</span>
+                            </div>
+
+                            <!--Primera tarea-->
+                            <div class="tarjeta">
+
+                                <div class="titulo-tarea">
+                                    <span class="circulo"></span>
+                                    <h4>Diseñar interfaz de usuario</h4>
+                                    <img src="img/opciones.svg" alt="Opciones">
+                                </div>
+
+                                <div class="datos-tarea">
+                                    <div class="fecha">
+                                        <img src="img/calendario.svg" alt="">
+                                        <span>20 dic</span>
+                                    </div>
+
+                                    <span class="categoria diseno">Diseño</span>
+                                </div>
+
+                            </div>
+
+                            <!--Segunda tarea-->
+                            <div class="tarjeta">
+
+                                <div class="titulo-tarea">
+                                    <span class="circulo"></span>
+                                    <h4>Implementar modo oscuro</h4>
+                                    <img src="img/opciones.svg" alt="Opciones">
+                                </div>
+
+                                <div class="datos-tarea">
+                                    <div class="fecha">
+                                        <img src="img/calendario.svg" alt="">
+                                        <span>22 dic</span>
+                                    </div>
+
+                                    <span class="categoria frontend">Frontend</span>
+                                </div>
+
+                            </div>
+
+                            <!--Tercera tarea-->
+                            <div class="tarjeta">
+
+                                <div class="titulo-tarea">
+                                    <span class="circulo"></span>
+                                    <h4>Revisar documentación</h4>
+                                    <img src="img/opciones.svg" alt="Opciones">
+                                </div>
+
+                                <div class="datos-tarea">
+                                    <div class="fecha">
+                                        <img src="img/calendario.svg" alt="">
+                                        <span>24 dic</span>
+                                    </div>
+
+                                    <span class="categoria docs">Docs</span>
+                                </div>
+
+                            </div>
+
+                            <button type="button" class="anadir-tarea">
+                                <img src="img/anadir.svg" alt="">
+                                Añadir tarea
+                            </button>
+
+                        </div>
+
+                        <!--Columna en proceso-->
+                        <div class="columna en-proceso">
+
+                            <div class="titulo-columna">
+                                <span class="punto"></span>
+                                <h3>En proceso</h3>
+                                <span class="contador">2</span>
+                            </div>
+
+                            <!--Primera tarea-->
+                            <div class="tarjeta">
+
+                                <div class="titulo-tarea">
+                                    <span class="circulo"></span>
+                                    <h4>Optimizar rendimiento</h4>
+                                    <img src="img/opciones.svg" alt="Opciones">
+                                </div>
+
+                                <div class="datos-tarea">
+                                    <div class="fecha">
+                                        <img src="img/calendario.svg" alt="">
+                                        <span>19 dic</span>
+                                    </div>
+
+                                    <span class="categoria backend">Backend</span>
+                                </div>
+
+                            </div>
+
+                            <!--Segunda tarea-->
+                            <div class="tarjeta">
+
+                                <div class="titulo-tarea">
+                                    <span class="circulo"></span>
+                                    <h4>Corregir errores</h4>
+                                    <img src="img/opciones.svg" alt="Opciones">
+                                </div>
+
+                                <div class="datos-tarea">
+                                    <div class="fecha">
+                                        <img src="img/calendario.svg" alt="">
+                                        <span>21 dic</span>
+                                    </div>
+
+                                    <span class="categoria bug">Bug</span>
+                                </div>
+
+                            </div>
+
+                            <button type="button" class="anadir-tarea">
+                                <img src="img/anadir.svg" alt="">
+                                Añadir tarea
+                            </button>
+
+                        </div>
+
+                        <!--Columna completadas-->
+                        <div class="columna completadas">
+
+                            <div class="titulo-columna">
+                                <span class="punto"></span>
+                                <h3>Completadas</h3>
+                                <span class="contador">1</span>
+                            </div>
+
+                            <!--Tarea completada-->
+                            <div class="tarjeta tarea-completada">
+
+                                <div class="titulo-tarea">
+                                    <img src="img/completada.svg" alt="Completada">
+                                    <h4>Crear base de datos</h4>
+                                    <img src="img/opciones.svg" alt="Opciones">
+                                </div>
+
+                                <div class="datos-tarea">
+                                    <div class="fecha">
+                                        <img src="img/calendario.svg" alt="">
+                                        <span>18 dic</span>
+                                    </div>
+
+                                    <span class="categoria backend">Backend</span>
+                                </div>
+
+                            </div>
+
+                            <button type="button" class="anadir-tarea">
+                                <img src="img/anadir.svg" alt="">
+                                Añadir tarea
+                            </button>
+
+                        </div>
+
+                    </div>
 
                 </section>
+
                 <!--Panel derecho-->
                 <aside class="panel-derecho">
 
-                    <!-- Progreso y categorias -->
-                    <div class="progreso"></div>
+                    <!--Progreso y categorias-->
+                    <div class="progreso">
+                         <h2>Tu progreso</h2>
+
+                        <!--Circulo de progreso-->
+                        <div class="circulo-progreso">
+                            <span>17%</span>
+                        </div>
+
+                        <p class="tareas-completadas">
+                            1 de 6 tareas completadas
+                        </p>
+
+                        <p class="mensaje-progreso">¡Sigue así!</p>
+
+                        <hr>
+
+                        <!--Lista de categorias-->
+                        <div class="categorias">
+
+                            <h3>Categorías</h3>
+
+                            <div class="fila-categoria">
+                                <span class="punto diseno"></span>
+                                <span>Diseño</span>
+                                <span class="cantidad">1</span>
+                            </div>
+
+                            <div class="fila-categoria">
+                                <span class="punto backend"></span>
+                                <span>Backend</span>
+                                <span class="cantidad">2</span>
+                            </div>
+
+                            <div class="fila-categoria">
+                                <span class="punto frontend"></span>
+                                <span>Frontend</span>
+                                <span class="cantidad">1</span>
+                            </div>
+
+                            <div class="fila-categoria">
+                                <span class="punto docs"></span>
+                                <span>Docs</span>
+                                <span class="cantidad">1</span>
+                            </div>
+
+                            <div class="fila-categoria">
+                                <span class="punto bug"></span>
+                                <span>Bug</span>
+                                <span class="cantidad">1</span>
+                            </div>
+
+                        </div>
+
+                    </div>
 
                     <!--Mensaje motivador-->
-                    <div class="motivacion"></div>
+                    <div class="motivacion">
+
+                        <img src="img/trofeo.svg" alt="Trofeo">
+
+                        <h2>¡Tú puedes!</h2>
+
+                        <p>Pequeños pasos, grandes logros.</p>
+
+                        <p>¡Cada tarea cuenta!</p>
+
+                    </div>
 
                 </aside>
             </div>
