@@ -763,3 +763,150 @@ img {
 .campo-fecha > img {
     display: none;
 }
+
+/*Diseño responsive para tablet*/
+
+@media (max-width: 1200px) {
+
+    .aplicacion {
+        flex-direction: column;
+    }
+
+    .menu-lateral {
+        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 16px 24px;
+    }
+
+    .logo {
+        margin-bottom: 0;
+    }
+
+    .menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .menu a {
+        padding: 10px;
+    }
+
+    .mensaje-lateral {
+        display: none;
+    }
+
+    .panel-principal {
+        grid-template-columns: 1fr;
+    }
+
+    .panel-derecho {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/*Diseño responsive para móvil*/
+
+@media (max-width: 768px) {
+
+    .menu-lateral {
+        flex-direction: column;
+        padding: 16px;
+        gap: 16px;
+    }
+
+    .menu {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        gap: 8px;
+    }
+
+    .menu a {
+        font-size: 13px;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .cabecera {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .buscador {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .usuario {
+        gap: 10px;
+    }
+
+    .avatar {
+        width: 34px;
+        height: 34px;
+    }
+
+    .panel-principal {
+        padding: 16px;
+        gap: 16px;
+    }
+
+    .zona-tareas {
+        gap: 16px;
+    }
+
+    .bienvenida {
+        padding: 20px;
+        min-height: auto;
+    }
+
+    .texto-bienvenida h1 {
+        font-size: 22px;
+    }
+
+    .texto-bienvenida p {
+        font-size: 13px;
+    }
+
+    .bienvenida img {
+        width: 80px;
+    }
+
+    .formulario {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nombre-tarea,
+    .campo-fecha,
+    .campo-categoria,
+    .boton-anadir {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .campo-fecha input,
+    .campo-categoria select {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .tablero {
+        grid-template-columns: 1fr;
+    }
+
+    .columna {
+        min-height: auto;
+    }
+
+    .panel-derecho {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+}
