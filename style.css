@@ -1,5 +1,4 @@
 /*Estilos Generales*/
-
 * {
     margin: 0;
     padding: 0;
@@ -34,8 +33,7 @@ img {
 }
 
 
-/* ESTRUCTURA PRINCIPAL */
-
+/*Estructura Principal*/
 .aplicacion {
     display: flex;
     min-height: 100vh;
@@ -64,4 +62,87 @@ img {
     display: flex;
     flex-direction: column;
     gap: 24px;
+}
+
+/*Menu Lateral*/
+.menu-lateral {
+    width: 240px;
+    flex-shrink: 0;
+    background-color: #073B3D;
+    color: white;
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+/*Logotipo*/
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+}
+
+.logo h2 {
+    font-size: 26px;
+}
+
+.logo span {
+    color: #65D9B6;
+}
+/*Menu de Navegación*/
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    border-radius: 8px;
+    color: #D5EEEA;
+}
+
+.menu a img {
+    width: 22px;
+    height: 22px;
+}
+
+.menu a.activo {
+    background-color: #BCE9DC;
+    color: #073B3D;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    background-color: #BCE9DC;
+    color: #073B3D;
+}
+
+/*Mensaje inferior del menu*/
+
+.mensaje-lateral {
+    margin-top: auto;
+    padding: 30px 10px 10px;
+    text-align: center;
+}
+
+.mensaje-lateral img {
+    width: 130px;
+    margin: 0 auto 20px;
+}
+
+.mensaje-lateral p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #D5EEEA;
 }
