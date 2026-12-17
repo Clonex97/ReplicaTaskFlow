@@ -1,11 +1,14 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TaskFlow</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <div class="aplicacion">
@@ -13,36 +16,89 @@
         <!--Menu lateral-->
         <aside class="menu-lateral">
 
+            <!--Logo de TaskFlow-->
+            <div class="logo">
+                <img src="img/logo.svg" alt="Logo">
+                <h2>Task<span>Flow</span></h2>
+            </div>
+
+            <!--Menu de navegacion-->
+            <nav class="menu">
+
+                <a href="#" class="activo">
+                    <img src="img/inicio.svg" alt="">
+                    Inicio
+                </a>
+
+                <a href="#">
+                    <img src="img/estadisticas.svg" alt="">
+                    Estadísticas
+                </a>
+
+                <a href="#">
+                    <img src="img/configuracion.svg" alt="">
+                    Configuración
+                </a>
+
+                <a href="#">
+                    <img src="img/informacion.svg" alt="">
+                    Acerca de
+                </a>
+
+            </nav>
+            <!--Imagen y frase motivadora-->
+            <div class="mensaje-lateral">
+                <img src="img/cohete.svg" alt="Cohete">
+                <p>¡Organiza, avanza y alcanza tus objetivos!</p>
+            </div>
+
         </aside>
 
         <!--Contenido principal-->
         <main class="contenido">
-
             <!--Cabecera superior-->
             <header class="cabecera">
-
+                <!--Buscador de tareas-->
+                <div class="buscador">
+                    <img src="img/buscar.svg" alt="Buscar">
+                    <input type="search" placeholder="Buscar tareas...">
+                </div>
+                <!--Notificaciones y usuario-->
+                <div class="usuario">
+                    <button class="notificaciones" aria-label="Notificaciones">
+                        <img src="img/campana.svg" alt="">
+                        <span class="punto-rojo"></span>
+                    </button>
+                    <div class="perfil">
+                        <span class="avatar">JD</span>
+                        <img src="img/flecha.svg" alt="Perfil">
+                    </div>
+                </div>
             </header>
 
+            <!--Panel principal-->
             <div class="panel-principal">
-
                 <!--Zona de tareas-->
                 <section class="zona-tareas">
-
+                    <!--Mensaje de bienvenida-->
                     <div class="bienvenida"></div>
-
+                    <!--Formulario de nueva tarea-->
                     <div class="nueva-tarea"></div>
-
+                    <!--Tablero de tareas-->
                     <div class="tablero"></div>
                 </section>
-
                 <!--Panel derecho-->
                 <aside class="panel-derecho">
-                     <div class="progreso"></div>
-
+                    <!-- Progreso y categorias -->
+                    <div class="progreso"></div>
+                    <!--Mensaje motivador-->
                     <div class="motivacion"></div>
+
                 </aside>
             </div>
         </main>
     </div>
+
 </body>
+
 </html>
