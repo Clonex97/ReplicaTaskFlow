@@ -738,3 +738,28 @@ img {
     color: #315E53;
     line-height: 1.6;
 }
+
+/*Color de los iconos activos*/
+
+.menu a.activo img,
+.menu a:hover img {
+    filter: brightness(0) saturate(100%);
+}
+
+/*Ajustes del selector*/
+
+.campo-categoria select {
+    border: none;
+    outline: none;
+    background-color: transparent;
+}
+
+.campo-categoria:focus-within {
+    border-color: #008B72;
+}
+
+/*Ajuste del campo de fecha */
+
+.campo-fecha > img {
+    display: none;
+}
