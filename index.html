@@ -53,7 +53,7 @@
             </div>
 
         </aside>
-
+            <!--asdasd-->>
         <!--Contenido principal-->
         <main class="contenido">
             <!--Cabecera superior-->
@@ -78,19 +78,73 @@
 
             <!--Panel principal-->
             <div class="panel-principal">
+
                 <!--Zona de tareas-->
                 <section class="zona-tareas">
+
                     <!--Mensaje de bienvenida-->
-                    <div class="bienvenida"></div>
+                    <div class="bienvenida">
+                        <div class="texto-bienvenida">
+                            <h1>👋 ¡Hola, equipo!</h1>
+                            <p>Gestiona tus tareas de forma fácil y visual.</p>
+                        </div>
+                        <img src="img/avion.svg" alt="Avion de papel">
+                    </div>
+
                     <!--Formulario de nueva tarea-->
-                    <div class="nueva-tarea"></div>
+                    <div class="nueva-tarea">
+                        <div class="titulo-formulario">
+                                <img src="img/anadir.svg" alt="">
+                                 <h2>Añadir nueva tarea</h2>
+                        </div>
+
+                        <form class="formulario">
+
+                            <!--Nombre de la tarea-->
+                            <input type="text"
+                                class="nombre-tarea"
+                                placeholder="Escribe una nueva tarea..."
+                                aria-label="Nombre de la tarea">
+
+                            <!--Fecha de la tarea-->
+                            <div class="campo-fecha">
+                                <img src="img/calendario.svg" alt="">
+                                <input type="date" aria-label="Fecha">
+                            </div>
+
+                            <!--Categoria de la tarea-->
+                            <div class="campo-categoria">
+                                <img src="img/etiqueta.svg" alt="">
+
+                                <select aria-label="Categoria">
+                                    <option>Sin categoría</option>
+                                    <option>Diseño</option>
+                                    <option>Frontend</option>
+                                    <option>Backend</option>
+                                    <option>Docs</option>
+                                    <option>Bug</option>
+                                </select>
+                            </div>
+
+                            <!--Boton para añadir-->
+                            <button type="button" class="boton-anadir">
+                                <img src="img/anadir.svg" alt="">
+                                Añadir
+                            </button>
+
+                        </form>
+                    </div>
+
                     <!--Tablero de tareas-->
                     <div class="tablero"></div>
+
                 </section>
                 <!--Panel derecho-->
                 <aside class="panel-derecho">
+
                     <!-- Progreso y categorias -->
                     <div class="progreso"></div>
+
                     <!--Mensaje motivador-->
                     <div class="motivacion"></div>
 
