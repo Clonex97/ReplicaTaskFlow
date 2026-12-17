@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="aplicacion">
+
+        <!--Menu lateral-->
+        <aside class="menu-lateral">
+
+            <!--Logo de TaskFlow-->
+            <div class="logo">
+                <img src="img/logo.svg" alt="Logo">
+                <h2>Task<span>Flow</span></h2>
+            </div>
+
+            <!--Menu de navegacion-->
+            <nav class="menu">
+
+                <a href="#" class="activo">
+                    <img src="img/inicio.svg" alt="">
+                    Inicio
+                </a>
+
+                <a href="#">
+                    <img src="img/estadisticas.svg" alt="">
+                    Estadísticas
+                </a>
+
+                <a href="#">
+                    <img src="img/configuracion.svg" alt="">
+                    Configuración
+                </a>
+
+                <a href="#">
+                    <img src="img/informacion.svg" alt="">
+                    Acerca de
+                </a>
+
+            </nav>
+            <!--Imagen y frase motivadora-->
+            <div class="mensaje-lateral">
+                <img src="img/cohete.svg" alt="Cohete">
+                <p>¡Organiza, avanza y alcanza tus objetivos!</p>
+            </div>
+
+        </aside>
+            <!--asdasd-->>
+        <!--Contenido principal-->
+        <main class="contenido">
+            <!--Cabecera superior-->
+            <header class="cabecera">
+                <!--Buscador de tareas-->
+                <div class="buscador">
+                    <img src="img/buscar.svg" alt="Buscar">
+                    <input type="search" placeholder="Buscar tareas...">
+                </div>
+                <!--Notificaciones y usuario-->
+                <div class="usuario">
+                    <button class="notificaciones" aria-label="Notificaciones">
+                        <img src="img/campana.svg" alt="">
+                        <span class="punto-rojo"></span>
+                    </button>
+                    <div class="perfil">
+                        <span class="avatar">JD</span>
+                        <img src="img/flecha.svg" alt="Perfil">
+                    </div>
+                </div>
+            </header>
+
+            <!--Panel principal-->
+            <div class="panel-principal">
+
+                <!--Zona de tareas-->
+                <section class="zona-tareas">
+
+                    <!--Mensaje de bienvenida-->
+                    <div class="bienvenida">
+                        <div class="texto-bienvenida">
+                            <h1>👋 ¡Hola, equipo!</h1>
+                            <p>Gestiona tus tareas de forma fácil y visual.</p>
+                        </div>
+                        <img src="img/avion.svg" alt="Avion de papel">
+                    </div>
+
+                    <!--Formulario de nueva tarea-->
+                    <div class="nueva-tarea">
+                        <div class="titulo-formulario">
+                                <img src="img/anadir.svg" alt="">
+                                 <h2>Añadir nueva tarea</h2>
+                        </div>
+
+                        <form class="formulario">
+
+                            <!--Nombre de la tarea-->
+                            <input type="text"
+                                class="nombre-tarea"
+                                placeholder="Escribe una nueva tarea..."
+                                aria-label="Nombre de la tarea">
+
+                            <!--Fecha de la tarea-->
+                            <div class="campo-fecha">
+                                <img src="img/calendario.svg" alt="">
+                                <input type="date" aria-label="Fecha">
+                            </div>
+
+                            <!--Categoria de la tarea-->
+                            <div class="campo-categoria">
+                                <img src="img/etiqueta.svg" alt="">
+
+                                <select aria-label="Categoria">
+                                    <option>Sin categoría</option>
+                                    <option>Diseño</option>
+                                    <option>Frontend</option>
+                                    <option>Backend</option>
+                                    <option>Docs</option>
+                                    <option>Bug</option>
+                                </select>
+                            </div>
+
+                            <!--Boton para añadir-->
+                            <button type="button" class="boton-anadir">
+                                <img src="img/anadir.svg" alt="">
+                                Añadir
+                            </button>
+
+                        </form>
+                    </div>
+
+                    
+                    <!--Tablero de tareas-->
+                    <div class="tablero">
+
+                        <!--Columna por hacer-->
+                        <div class="columna por-hacer">
+
+                            <div class="titulo-columna">
+                                <span class="punto"></span>
+                                <h3>Por hacer</h3>
+                                <span class="contador">3</span>
+                            </div>
+
+                            <!--Primera tarea-->
+                            <div class="tarjeta">
+
+                                <div class="titulo-tarea">
+                                    <span class="circulo"></span>
+                                    <h4>Diseñar interfaz de usuario</h4>
+                                    <img src="img/opciones.svg" alt="Opciones">
+                                </div>
+
+                                <div class="datos-tarea">
+                                    <div class="fecha">
+                                        <img src="img/calendario.svg" alt="">
+                                        <span>20 dic</span>
+                                    </div>
+
+                                    <span class="categoria diseno">Diseño</span>
+                                </div>
+
+                            </div>
+
+                            <!--Segunda tarea-->
+                            <div class="tarjeta">
+
+                                <div class="titulo-tarea">
+                                    <span class="circulo"></span>
+                                    <h4>Implementar modo oscuro</h4>
+                                    <img src="img/opciones.svg" alt="Opciones">
+                                </div>
+
+                                <div class="datos-tarea">
+                                    <div class="fecha">
+                                        <img src="img/calendario.svg" alt="">
+                                        <span>22 dic</span>
+                                    </div>
+
+                                    <span class="categoria frontend">Frontend</span>
+                                </div>
+
+                            </div>
+
+                            <!--Tercera tarea-->
+                            <div class="tarjeta">
+
+                                <div class="titulo-tarea">
+                                    <span class="circulo"></span>
+                                    <h4>Revisar documentación</h4>
+                                    <img src="img/opciones.svg" alt="Opciones">
+                                </div>
+
+                                <div class="datos-tarea">
+                                    <div class="fecha">
+                                        <img src="img/calendario.svg" alt="">
+                                        <span>24 dic</span>
+                                    </div>
+
+                                    <span class="categoria docs">Docs</span>
+                                </div>
+
+                            </div>
+
+                            <button type="button" class="anadir-tarea">
+                                <img src="img/anadir.svg" alt="">
+                                Añadir tarea
+                            </button>
+
+                        </div>
+
+                        <!--Columna en proceso-->
+                        <div class="columna en-proceso">
+
+                            <div class="titulo-columna">
+                                <span class="punto"></span>
+                                <h3>En proceso</h3>
+                                <span class="contador">2</span>
+                            </div>
+
+                            <!--Primera tarea-->
+                            <div class="tarjeta">
+
+                                <div class="titulo-tarea">
+                                    <span class="circulo"></span>
+                                    <h4>Optimizar rendimiento</h4>
+                                    <img src="img/opciones.svg" alt="Opciones">
+                                </div>
+
+                                <div class="datos-tarea">
+                                    <div class="fecha">
+                                        <img src="img/calendario.svg" alt="">
+                                        <span>19 dic</span>
+                                    </div>
+
+                                    <span class="categoria backend">Backend</span>
+                                </div>
+
+                            </div>
+
+                            <!--Segunda tarea-->
+                            <div class="tarjeta">
+
+                                <div class="titulo-tarea">
+                                    <span class="circulo"></span>
+                                    <h4>Corregir errores</h4>
+                                    <img src="img/opciones.svg" alt="Opciones">
+                                </div>
+
+                                <div class="datos-tarea">
+                                    <div class="fecha">
+                                        <img src="img/calendario.svg" alt="">
+                                        <span>21 dic</span>
+                                    </div>
+
+                                    <span class="categoria bug">Bug</span>
+                                </div>
+
+                            </div>
+
+                            <button type="button" class="anadir-tarea">
+                                <img src="img/anadir.svg" alt="">
+                                Añadir tarea
+                            </button>
+
+                        </div>
+
+                        <!--Columna completadas-->
+                        <div class="columna completadas">
+
+                            <div class="titulo-columna">
+                                <span class="punto"></span>
+                                <h3>Completadas</h3>
+                                <span class="contador">1</span>
+                            </div>
+
+                            <!--Tarea completada-->
+                            <div class="tarjeta tarea-completada">
+
+                                <div class="titulo-tarea">
+                                    <img src="img/completada.svg" alt="Completada">
+                                    <h4>Crear base de datos</h4>
+                                    <img src="img/opciones.svg" alt="Opciones">
+                                </div>
+
+                                <div class="datos-tarea">
+                                    <div class="fecha">
+                                        <img src="img/calendario.svg" alt="">
+                                        <span>18 dic</span>
+                                    </div>
+
+                                    <span class="categoria backend">Backend</span>
+                                </div>
+
+                            </div>
+
+                            <button type="button" class="anadir-tarea">
+                                <img src="img/anadir.svg" alt="">
+                                Añadir tarea
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!--Panel derecho-->
+                <aside class="panel-derecho">
+
+                    <!--Progreso y categorias-->
+                    <div class="progreso">
+                         <h2>Tu progreso</h2>
+
+                        <!--Circulo de progreso-->
+                        <div class="circulo-progreso">
+                            <span>17%</span>
+                        </div>
+
+                        <p class="tareas-completadas">
+                            1 de 6 tareas completadas
+                        </p>
+
+                        <p class="mensaje-progreso">¡Sigue así!</p>
+
+                        <hr>
+
+                        <!--Lista de categorias-->
+                        <div class="categorias">
+
+                            <h3>Categorías</h3>
+
+                            <div class="fila-categoria">
+                                <span class="punto diseno"></span>
+                                <span>Diseño</span>
+                                <span class="cantidad">1</span>
+                            </div>
+
+                            <div class="fila-categoria">
+                                <span class="punto backend"></span>
+                                <span>Backend</span>
+                                <span class="cantidad">2</span>
+                            </div>
+
+                            <div class="fila-categoria">
+                                <span class="punto frontend"></span>
+                                <span>Frontend</span>
+                                <span class="cantidad">1</span>
+                            </div>
+
+                            <div class="fila-categoria">
+                                <span class="punto docs"></span>
+                                <span>Docs</span>
+                                <span class="cantidad">1</span>
+                            </div>
+
+                            <div class="fila-categoria">
+                                <span class="punto bug"></span>
+                                <span>Bug</span>
+                                <span class="cantidad">1</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!--Mensaje motivador-->
+                    <div class="motivacion">
+
+                        <img src="img/trofeo.svg" alt="Trofeo">
+
+                        <h2>¡Tú puedes!</h2>
+
+                        <p>Pequeños pasos, grandes logros.</p>
+
+                        <p>¡Cada tarea cuenta!</p>
+
+                    </div>
+
+                </aside>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>
